@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.env
+response_debug.json
+.DS_Store
