@@ -82,13 +82,14 @@ Over 4 months, it monitored 8 parks across 500+ date/stay combinations and sent 
 
 Real alerts received during operation:
 
-<p>
-  <img src="screenshots/email-alert.png" alt="Email alert" width="500">
-  &nbsp;&nbsp;
-  <img src="screenshots/whatsapp-alert.png" alt="WhatsApp alert" width="280">
-  &nbsp;&nbsp;
-  <img src="screenshots/push-notification.png" alt="Push notification" width="280">
-</p>
+### Email alert
+<img src="screenshots/email-alert.png" alt="Email alert" width="600">
+
+### WhatsApp alert
+<img src="screenshots/whatsapp-alert.png" alt="WhatsApp alert" width="400">
+
+### Push notification
+<img src="screenshots/push-notification.png" alt="Push notification" width="400">
 
 ## What I learned
 
